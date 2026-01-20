@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Majeed Abdulwali | Full Stack Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0a0a0a',
+                            card: '#171717',
+                            accent: '#3b82f6', // Electric Blue for "Tech" vibe
+                            text: '#e5e5e5',
+                            muted: '#a3a3a3'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0a0a0a; color: #e5e5e5; }
+        .glass-card {
+            background: rgba(23, 23, 23, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-2px);
+            border-color: #3b82f6;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0a0a0a; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #555; }
+    </style>
+</head>
+<body class="antialiased selection:bg-blue-500 selection:text-white">
+
+    <nav class="fixed w-full z-50 top-0 left-0 border-b border-white/10 bg-brand-dark/80 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold tracking-tighter">Majeed<span class="text-blue-500">.Dev</span></h1>
+            <a href="mailto:contact@majeed.dev" class="bg-white text-black px-4 py-2 rounded-full text-sm font-semibold hover:bg-gray-200 transition">Hire Me</a>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-20 px-6 max-w-5xl mx-auto">
+        <header class="mb-16 animate-fade-in-up">
+            <div class="inline-block px-3 py-1 mb-4 text-xs font-medium tracking-wider text-blue-400 uppercase bg-blue-500/10 rounded-full border border-blue-500/20">
+                Available for Hackathons & Remote Work
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6 leading-tight">
+                I build functional <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">MVPs & Products</span> fast.
+            </h1>
+            <p class="text-xl text-brand-muted max-w-2xl leading-relaxed">
+                I'm <strong>Majeed Abdulwali</strong>, a Full Stack Developer and CS Undergraduate at FUOYE. I specialize in turning concepts into market-ready code using Next.js, Python, and Cloud Tech.
+            </p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            
+            <div class="glass-card p-8 rounded-2xl md:col-span-2">
+                <h3 class="text-lg font-semibold mb-4 text-white">Core Technologies</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                    <div class="space-y-2">
+                        <div class="h-1 w-8 bg-blue-500 rounded-full"></div>
+                        <p class="text-sm font-bold text-white">Frontend</p>
+                        <p class="text-xs text-brand-muted">Next.js, React, Tailwind CSS, HTML5</p>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="h-1 w-8 bg-green-500 rounded-full"></div>
+                        <p class="text-sm font-bold text-white">Backend</p>
+                        <p class="text-xs text-brand-muted">Python (Flask), Node.js, Firebase</p>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="h-1 w-8 bg-orange-500 rounded-full"></div>
+                        <p class="text-sm font-bold text-white">Cloud & AI</p>
+                        <p class="text-xs text-brand-muted">AWS Educate, AI Integration</p>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="h-1 w-8 bg-purple-500 rounded-full"></div>
+                        <p class="text-sm font-bold text-white">Mobile</p>
+                        <p class="text-xs text-brand-muted">Native Android (Java)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card p-8 rounded-2xl flex flex-col justify-between bg-gradient-to-br from-blue-900/20 to-transparent">
+                <div>
+                    <h3 class="text-4xl font-bold text-white mb-1">100%</h3>
+                    <p class="text-sm text-brand-muted">Commitment to Clean Code</p>
+                </div>
+                <div class="mt-8">
+                    <p class="text-xs font-mono text-blue-400">Current Role</p>
+                    <p class="text-sm font-semibold">Faculty Governor (100L)</p>
+                    <p class="text-xs text-brand-muted">Leading & Building at FUOYE</p>
+                </div>
+            </div>
+
+            <a href="https://pulsar-cbt.vercel.app" target="_blank" class="glass-card p-6 rounded-2xl group cursor-pointer">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="p-2 bg-blue-500/20 rounded-lg text-blue-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <span class="text-xs font-mono text-brand-muted group-hover:text-white transition">Live Demo &nearr;</span>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Pulsar CBT</h3>
+                <p class="text-sm text-brand-muted mb-4">A comprehensive Computer Based Test practice platform built for students.</p>
+                <div class="flex gap-2">
+                    <span class="text-[10px] bg-white/5 px-2 py-1 rounded border border-white/10">Next.js</span>
+                    <span class="text-[10px] bg-white/5 px-2 py-1 rounded border border-white/10">Vercel</span>
+                </div>
+            </a>
+
+            <div class="glass-card p-6 rounded-2xl">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="p-2 bg-purple-500/20 rounded-lg text-purple-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                    </div>
+                </div>
+                <h3 class="text-xl font-bold mb-2">ScholarHub</h3>
+                <p class="text-sm text-brand-muted mb-4">Educational web app connecting students with resources. Feature-rich backend.</p>
+                <div class="flex gap-2">
+                    <span class="text-[10px] bg-white/5 px-2 py-1 rounded border border-white/10">Firebase</span>
+                    <span class="text-[10px] bg-white/5 px-2 py-1 rounded border border-white/10">JavaScript</span>
+                </div>
+            </div>
+
+            <a href="https://oseni-portfolio.vercel.app" target="_blank" class="glass-card p-6 rounded-2xl group cursor-pointer">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="p-2 bg-green-500/20 rounded-lg text-green-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <span class="text-xs font-mono text-brand-muted group-hover:text-white transition">Client Work &nearr;</span>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Oseni Portfolio</h3>
+                <p class="text-sm text-brand-muted mb-4">Professional portfolio development for a client. Clean UI and fast load times.</p>
+                <div class="flex gap-2">
+                    <span class="text-[10px] bg-white/5 px-2 py-1 rounded border border-white/10">Tailwind</span>
+                    <span class="text-[10px] bg-white/5 px-2 py-1 rounded border border-white/10">React</span>
+                </div>
+            </a>
+            
+             <div class="glass-card p-6 rounded-2xl">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="p-2 bg-pink-500/20 rounded-lg text-pink-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                    </div>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Rhythm Music</h3>
+                <p class="text-sm text-brand-muted mb-4">Native Android music player app built from scratch.</p>
+                <div class="flex gap-2">
+                    <span class="text-[10px] bg-white/5 px-2 py-1 rounded border border-white/10">Java</span>
+                    <span class="text-[10px] bg-white/5 px-2 py-1 rounded border border-white/10">Android Studio</span>
+                </div>
+            </div>
+
+        </div>
+
+        <footer class="mt-20 border-t border-white/10 pt-10 text-center">
+            <h2 class="text-2xl font-bold mb-6">Let's build something useful.</h2>
+            <div class="flex justify-center gap-6 mb-8">
+                <a href="#" class="text-brand-muted hover:text-white transition">GitHub</a>
+                <a href="#" class="text-brand-muted hover:text-white transition">Twitter</a>
+                <a href="#" class="text-brand-muted hover:text-white transition">LinkedIn</a>
+            </div>
+            <p class="text-sm text-brand-muted">© 2026 Majeed Abdulwali. Built for Speed.</p>
+        </footer>
+    </main>
+
+</body>
+</html>
